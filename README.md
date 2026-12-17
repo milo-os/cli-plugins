@@ -10,6 +10,7 @@ Milo services ship their own command-line experiences as plugins. This catalog i
 |------|-------------|
 | [assistant](plugins/assistant.yaml) | Chat with Patch, the Datum Cloud assistant, and browse your conversation history |
 | [billing](plugins/billing.yaml) | View metered usage and spend for your organization or project |
+| [feedback](plugins/feedback.yaml) | Search and vote on the roadmap, send feedback and report security issues |
 | [ipam](plugins/ipam.yaml) | Manage IP address space (pools and prefixes) across the platform |
 | [search](plugins/search.yaml) | Search for resources across the platform by kind, name, and project scope |
 | [telemetry](plugins/telemetry.yaml) | Query logs for your Datum Cloud projects |
