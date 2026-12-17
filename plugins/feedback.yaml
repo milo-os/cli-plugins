@@ -1,0 +1,48 @@
+# Feedback CLI plugin (milo-feedback): `datumctl feedback` searches and votes
+# on roadmap posts, sends feedback and files private security reports.
+# Versions/checksums point at the milo-os/feedback GitHub release assets.
+apiVersion: datumctl.datum.net/v1alpha1
+kind: Plugin
+metadata:
+  name: feedback
+spec:
+  shortDescription: Search and vote on the roadmap, send feedback and report security issues
+  homepage: https://github.com/milo-os/feedback
+  version: v0.1.0
+  platforms:
+    - selector:
+        matchLabels:
+          os: linux
+          arch: amd64
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Linux_x86_64.tar.gz
+      sha256: 2ce0faedc4a13e7af639ebd7eebc0d7964334e8b877cc86efee3a3bb4b5c9407
+    - selector:
+        matchLabels:
+          os: linux
+          arch: arm64
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Linux_arm64.tar.gz
+      sha256: a6b9cc36b37b86930b2035df5712bd0ee84dcb18b8c6070de6a4699dda5176f8
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: amd64
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Darwin_x86_64.tar.gz
+      sha256: 50913a5f85117e41e076ed67bf873ff0005821f5c3dd2ea09f1b19fba0a184da
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: arm64
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Darwin_arm64.tar.gz
+      sha256: 499b996eaef8cdb73e03968862fc3e47491e50c45cc49946abf556319094f111
+    - selector:
+        matchLabels:
+          os: windows
+          arch: amd64
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Windows_x86_64.zip
+      sha256: 49e4a38242f0e80ff0d07f96613cebc6f074b9f4db751d67352eb9ad3056e75c
+    - selector:
+        matchLabels:
+          os: windows
+          arch: arm64
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Windows_arm64.zip
+      sha256: 3fd865ceea60353bf537ac2a061804829632e23155505b84fda3d42c8ad5f9cf
