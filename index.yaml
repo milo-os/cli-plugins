@@ -104,44 +104,44 @@ items:
     shortDescription: Search and vote on the roadmap, send feedback and report security
       issues
     homepage: https://github.com/milo-os/feedback
-    version: v0.1.0
+    version: v0.1.1
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Linux_x86_64.tar.gz
-      sha256: 2ce0faedc4a13e7af639ebd7eebc0d7964334e8b877cc86efee3a3bb4b5c9407
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.1/milo-feedback_Linux_x86_64.tar.gz
+      sha256: 27e60a80ad1936a530db52256f7156bf436198713d15ba829a7fabeb24cc24d5
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Linux_arm64.tar.gz
-      sha256: a6b9cc36b37b86930b2035df5712bd0ee84dcb18b8c6070de6a4699dda5176f8
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.1/milo-feedback_Linux_arm64.tar.gz
+      sha256: 54bda784c857f704d9eeeda9908a8c615b813283dae9a7613e380d8c57a2935b
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Darwin_x86_64.tar.gz
-      sha256: 50913a5f85117e41e076ed67bf873ff0005821f5c3dd2ea09f1b19fba0a184da
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.1/milo-feedback_Darwin_x86_64.tar.gz
+      sha256: 8f2650e58b70debc42d75cad8721015030cc1aff48d43a763d44a01f03ca5958
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Darwin_arm64.tar.gz
-      sha256: 499b996eaef8cdb73e03968862fc3e47491e50c45cc49946abf556319094f111
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.1/milo-feedback_Darwin_arm64.tar.gz
+      sha256: 229d4c8cdcdf7dcbcae08ab43d1aae7731521afd9f4c785160870f7b26a5a997
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Windows_x86_64.zip
-      sha256: 49e4a38242f0e80ff0d07f96613cebc6f074b9f4db751d67352eb9ad3056e75c
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.1/milo-feedback_Windows_x86_64.zip
+      sha256: 4fdc9ad11c9b86bdd598f1388c5b5c0db0748431ad740f99e769d58d83945402
     - selector:
         matchLabels:
           os: windows
           arch: arm64
-      uri: https://github.com/milo-os/feedback/releases/download/v0.1.0/milo-feedback_Windows_arm64.zip
-      sha256: 3fd865ceea60353bf537ac2a061804829632e23155505b84fda3d42c8ad5f9cf
+      uri: https://github.com/milo-os/feedback/releases/download/v0.1.1/milo-feedback_Windows_arm64.zip
+      sha256: 6851931d36bdc8c8196f54dcbf5b88a45da84b171d01e55c740d7d12aaa21aee
 - apiVersion: datumctl.datum.net/v1alpha1
   kind: Plugin
   metadata:
