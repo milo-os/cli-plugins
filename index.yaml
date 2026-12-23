@@ -58,44 +58,44 @@ items:
   spec:
     shortDescription: View metered usage and spend for your organization or project
     homepage: https://github.com/milo-os/billing
-    version: v0.20.1
+    version: v0.20.2
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/milo-os/billing/releases/download/v0.20.1/milo-billing_Linux_x86_64.tar.gz
-      sha256: 94ca5a79ea2aef98d243ddeab1c327afb2c1089f6d2fdad2474436677730fa68
+      uri: https://github.com/milo-os/billing/releases/download/v0.20.2/milo-billing_Linux_x86_64.tar.gz
+      sha256: 3c9bf0937d136655a9f62a1f0ef35cffa2cbea6fc5a012286c1bc9c0417be434
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/milo-os/billing/releases/download/v0.20.1/milo-billing_Linux_arm64.tar.gz
-      sha256: 776fb1af5266f7e6e0c1e36cfa4c75188f37c0a99c6d5ff70bd01b6cd04150cb
+      uri: https://github.com/milo-os/billing/releases/download/v0.20.2/milo-billing_Linux_arm64.tar.gz
+      sha256: 54f6425976063f5758472df48e73854498d9fdeefe8c36c70c0b6a1b505f2809
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/milo-os/billing/releases/download/v0.20.1/milo-billing_Darwin_x86_64.tar.gz
-      sha256: 0b3fad932378ae50cc522ca74582cc04b1e824a43f5c3935b72d55ee4dc4cb20
+      uri: https://github.com/milo-os/billing/releases/download/v0.20.2/milo-billing_Darwin_x86_64.tar.gz
+      sha256: 3d82441fdcb29feb8a09795ed06052eed8f408918a292c4df2d7a02daa776beb
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/milo-os/billing/releases/download/v0.20.1/milo-billing_Darwin_arm64.tar.gz
-      sha256: 687d28545a0559d8fb51c2317423a623f3c5bb78b6cfba876858489d42f1eb03
+      uri: https://github.com/milo-os/billing/releases/download/v0.20.2/milo-billing_Darwin_arm64.tar.gz
+      sha256: 024778dd7eabd4973319a9df07f2ff1a2ca3211cb8f72ff7e7bc874a33fd819a
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/milo-os/billing/releases/download/v0.20.1/milo-billing_Windows_x86_64.zip
-      sha256: 579262dc386ddfce4d5286110e2bfcefe249b88844d0524cedd2f65ca4d95895
+      uri: https://github.com/milo-os/billing/releases/download/v0.20.2/milo-billing_Windows_x86_64.zip
+      sha256: 7becb06ce3b7c5d359be6d5ff8709cb46b9beb3157b375a01c06c4c461b7d7b2
     - selector:
         matchLabels:
           os: windows
           arch: arm64
-      uri: https://github.com/milo-os/billing/releases/download/v0.20.1/milo-billing_Windows_arm64.zip
-      sha256: ac3cf7bca2ab74a6c552646af7790e4600fad29e7c669c7dc16406269e20d3b0
+      uri: https://github.com/milo-os/billing/releases/download/v0.20.2/milo-billing_Windows_arm64.zip
+      sha256: 3968661d4675f994b1f2df6cb8f83fd62c7a41700d5424d194aeb4b2e58f126f
 - apiVersion: datumctl.datum.net/v1alpha1
   kind: Plugin
   metadata:
